@@ -1,3 +1,5 @@
+![](https://smart-bot.org/images/avatar-hover.png)
+
 # Описание стратегий
 
 * [Стратегия Buy-Sell](#buy-sell)
